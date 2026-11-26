@@ -1,0 +1,232 @@
+
+/* Basic Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f4ff;
+    color: #222;
+    min-height: 100vh;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #5146d8, #9b59e8);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Main Container */
+
+.container {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+/* Sections */
+
+.input-section,
+.output-section {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #5146d8;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #777;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* Labels */
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 8px;
+}
+
+/* Input Fields */
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #ddd;
+    border-radius: 8px;
+
+    font-size: 14px;
+    outline: none;
+    font-family: Arial, sans-serif;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #5146d8;
+}
+
+textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+select {
+    background: white;
+}
+
+/* Buttons */
+
+button {
+    padding: 13px 18px;
+    border: none;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* Button Group */
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.generate-btn {
+    background: #5146d8;
+    color: white;
+    flex: 1;
+}
+
+.clear-btn {
+    background: #eeeeee;
+    color: #333;
+}
+
+/* Output Box */
+
+.output-box {
+    background: #f7f6ff;
+
+    border: 1px dashed #8b5cf6;
+    border-radius: 10px;
+
+    padding: 20px;
+    min-height: 220px;
+
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Copy Button */
+
+.copy-btn {
+    width: 100%;
+    background: #16a085;
+    color: white;
+}
+
+/* Sample Box */
+
+.sample-box {
+    background: #fff8e7;
+    border-left: 4px solid #f0ad35;
+
+    padding: 18px;
+    margin-top: 25px;
+
+    border-radius: 8px;
+}
+
+.sample-box h3 {
+    color: #a66b00;
+    margin-bottom: 12px;
+}
+
+.sample-box p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.sample-btn {
+    margin-top: 15px;
+    background: #f0ad35;
+    color: white;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        grid-template-columns: 1fr;
+        margin: 15px auto;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Prompt Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>✨ AI Prompt Generator</h1>
+        <p>Build Better Prompts. Get Better Answers.</p>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Input Section -->
+        <section class="input-section">
+
+            <h2>📝 Create Your Prompt</h2>
+
+            <p class="description">
+                Enter the details below to create an effective AI prompt.
+            </p>
+
+            <label for="role">Role</label>
+            <input type="text" id="role"
+                placeholder="Example: Act as a teacher">
+
+            <label for="task">Task</label>
+            <textarea id="task"
+                placeholder="What should the AI do?"></textarea>
+
+            <label for="context">Context</label>
+            <textarea id="context"
+                placeholder="Provide background information"></textarea>
+
+            <label for="constraints">Constraints</label>
+            <textarea id="constraints"
+                placeholder="Example: Use simple English, under 200 words"></textarea>
+
+            <label for="format">Output Format</label>
+
+            <select id="format">
+                <option value="">Select Output Format</option>
+                <option value="Bullet Points">Bullet Points</option>
+                <option value="Paragraph">Paragraph</option>
+                <option value="Table">Table</option>
+                <option value="Step-by-Step Guide">Step-by-Step Guide</option>
+                <option value="Email">Email</option>
+                <option value="Code">Code</option>
+            </select>
+
+            <!-- Buttons -->
+            <div class="button-group">
+
+                <button class="generate-btn" onclick="generatePrompt()">
+                    ✨ Generate Prompt
+                </button>
+
+                <button class="clear-btn" onclick="clearFields()">
+                    🗑 Clear
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Output Section -->
+        <section class="output-section">
+
+            <h2>🚀 Generated Prompt</h2>
+
+            <p class="description">
+                Your generated prompt will appear below.
+            </p>
+
+            <div class="output-box" id="output">
+                Your prompt will appear here...
+            </div>
+
+            <button class="copy-btn" onclick="copyPrompt()">
+                📋 Copy Prompt
+            </button>
+
+            <!-- Sample Prompt -->
+            <div class="sample-box">
+
+                <h3>💡 Sample Prompt</h3>
+
+                <p>
+                    Act as a computer science teacher.
+                    Explain Artificial Intelligence to a first-year
+                    college student using simple English.
+                    Include five important points and real-world examples.
+                    Present the answer in bullet points.
+                </p>
+
+                <button class="sample-btn" onclick="loadSample()">
+                    Use Sample Prompt
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with ❤️ for College Students</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
